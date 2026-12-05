@@ -1,0 +1,123 @@
+.post-card {
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.post-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.post-card-who {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.post-card-name {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.post-card-name:hover {
+  color: var(--accent);
+}
+
+.post-card-meta {
+  font-size: 13px;
+  color: var(--meta);
+}
+
+.post-card-menu {
+  position: relative;
+}
+
+.post-card-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 20;
+  width: 160px;
+  padding: 6px;
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.post-card-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 10px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  text-align: left;
+  border-radius: 8px;
+}
+
+.post-card-dropdown button:hover {
+  background: var(--paper-dim);
+  color: var(--ink);
+}
+
+.post-card-dropdown button.danger {
+  color: var(--danger);
+}
+
+.post-card-body {
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post-card-image {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  margin-bottom: 14px;
+  border-radius: var(--radius);
+}
+
+.post-card-edit {
+  margin-bottom: 14px;
+}
+
+.post-card-edit textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-dim);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  resize: vertical;
+}
+
+.post-card-edit textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.post-card-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.post-card-error {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--danger);
+}
